@@ -98,3 +98,5 @@ Yes. All calculators at [https://tallytok.com](https://tallytok.com) are free to
 * **X (Twitter):** [@TallyTok_](https://x.com/TallyTok_)
 * **Facebook:** [facebook.com/talkytok](https://www.facebook.com/talkytok)
 * **Instagram:** [@tally_tok](https://www.instagram.com/tally_tok)
+
+* - [2026 TikTok Shop US & UK Fee Breakdown & Break-Even ROAS Guide](./2026-tiktok-shop-us-uk-fee-rates.md)
